@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>José Luis Gutiérrez | Desarrollador de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">JG<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Cambiar tema">
+        <span class="icon">🌙</span>
+      </button>
+      <button class="mobile-menu" aria-label="Menú móvil">☰</button>
+    </div>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="badge">Técnico Laboral en Programación de Software</span>
+      <h1>Hago que <span class="highlight">tu idea</span> sea software real.</h1>
+      <p class="hero-sub">APIs en C# · Interfaces en JavaScript · Herramientas en Python · Diseño centrado en el usuario.</p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
+        <a href="#contacto" class="btn btn-outline">Escríbeme</a>
+      </div>
+      <div class="hero-social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Correo">Correo</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-card card-1">
+        <div class="code-snippet">
+          <div class="line"><span class="token keyword">class</span> <span class="token class-name">Portfolio</span> {</div>
+          <div class="line indent"><span class="token keyword">constructor</span>() {</div>
+          <div class="line indent2"><span class="token keyword">this</span>.<span class="token property">skills</span> = [<span class="token string">'C#'</span>, <span class="token string">'JS'</span>, <span class="token string">'Python'</span>];</div>
+          <div class="line indent">}</div>
+          <div class="line">}</div>
+        </div>
+      </div>
+      <div class="floating-card card-2">
+        <div class="stat">
+          <div class="stat-number" data-target="71">0</div>
+          <div class="stat-label">Pruebas automatizadas</div>
+        </div>
+      </div>
+      <div class="floating-card card-3">
+        <div class="badge-glow">🚀 Disponible para prácticas</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre-mi">
+    <div class="section-header">
+      <h2>Sobre mí</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-image">
+        <div class="image-placeholder">
+          <img src="assets/banner.png" alt="José Luis Gutiérrez" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="fallback-avatar">JLG</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>Soy <strong>Técnico Laboral por Competencias en Programación de Software</strong> de la Universidad Pontificia Bolivariana (Bucaramanga, Colombia). Construyo software web completo: APIs, interfaces y utilidades de escritorio.</p>
+        <p>Me obsesionan el <strong>código legible</strong>, la <strong>arquitectura por capas</strong> y las interfaces que se sienten <strong>rápidas y profesionales</strong>.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="number">3+</span>
+            <span class="label">Años aprendiendo</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">5+</span>
+            <span class="label">Proyectos entregados</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">3</span>
+            <span class="label">Lenguajes principales</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="proyectos">
+    <div class="section-header">
+      <h2>Proyectos destacados</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="api">API</button>
+      <button class="filter-btn" data-filter="cli">CLI</button>
+    </div>
+    <div class="projects-grid" id="projects-grid">
+      <!-- projects injected by JS -->
+    </div>
+  </section>
+
+  <section class="skills" id="habilidades">
+    <div class="section-header">
+      <h2>Habilidades técnicas</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">⚙️</div>
+        <h3>Back-end</h3>
+        <p>C# · ASP.NET Core · EF Core · MySQL · Python · Flask</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <h3>Front-end</h3>
+        <p>HTML5 · CSS3 · JavaScript · GSAP · Responsive · Accesibilidad</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🛠️</div>
+        <h3>Herramientas</h3>
+        <p>Git · GitHub · VS Code · Figma · Postman · Linux · SQLite</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="section-header">
+      <h2>Contacto</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>¿Tienes un proyecto en mente? Escríbeme y lo construimos juntos.</p>
+        <div class="contact-methods">
+          <div class="method">
+            <span class="icon">✉️</span>
+            <div>
+              <strong>Correo</strong>
+              <a href="mailto:joseluismachado09@gmail.com">joseluismachado09@gmail.com</a>
+            </div>
+          </div>
+          <div class="method">
+            <span class="icon">💼</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <a href="#" target="_blank">José Luis Gutiérrez</a>
+            </div>
+          </div>
+          <div class="method">
+            <span class="icon">🐙</span>
+            <div>
+              <strong>GitHub</strong>
+              <a href="#" target="_blank">@joseluisgutierrezestudiante</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-group">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" required placeholder="Tu nombre">
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" required placeholder="tu@correo.com">
+        </div>
+        <div class="form-group">
+          <label for="message">Mensaje</label>
+          <textarea id="message" rows="5" required placeholder="Cuéntame sobre tu proyecto"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+        <div class="form-message" id="form-message"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">JG<span>.</span></div>
+      <p class="footer-text">Desarrollado con ❤️ en Bucaramanga, Santander, Colombia.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Correo">Correo</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> José Luis Gutiérrez. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">Mensaje enviado correctamente ✅</div>
+  <button class="scroll-top" id="scroll-top" aria-label="Subir">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
