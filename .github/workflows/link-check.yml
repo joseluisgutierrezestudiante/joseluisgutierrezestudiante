@@ -1,0 +1,21 @@
+name: Verificar enlaces rotos en README
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verificar enlaces en README.md
+        uses: lycheeverse/lychee-action@v1
+        with:
+          args: --no-progress --verbose README.md
+          fail: true
